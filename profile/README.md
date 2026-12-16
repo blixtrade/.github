@@ -4,9 +4,9 @@
 
 <h1 align="center">Blix Trade</h1>
 
-<p align="center"><b>Free, open-source tools for Solana memecoin and pump.fun traders.</b><br>
-Bubble maps, rug checks, wallet and whale tracking, PnL, a screener, paper trading, alerts and an MCP server.<br>
-Every tool runs with Node.js and nothing else: no dependencies, no API keys, MIT licensed.</p>
+<p align="center"><b>Free, open-source tools & SDKs for Solana memecoin and pump.fun traders.</b><br>
+Bubble maps, rug & bundle checks, wallet and whale tracking, PnL, screeners, alert bots, SDKs and MCP servers.<br>
+Zero runtime dependencies, offline test suites, MIT licensed.</p>
 
 <p align="center">
   <a href="https://blixvip.com/?utm_source=github&utm_medium=org-profile"><b>Open BLIX, the Solana memecoin terminal (0% trading fees) →</b></a>
@@ -21,28 +21,45 @@ Every tool runs with Node.js and nothing else: no dependencies, no API keys, MIT
 | [**solana-bubble-map**](https://github.com/blixtrade/solana-bubble-map) | Holder bubble map: top holders sized by supply, linked wallets grouped by shared funder. Spot bundles and insiders. |
 | [**solana-rug-checker**](https://github.com/blixtrade/solana-rug-checker) | Rug pull scanner: mint and freeze authority, Token-2022 traps, holder concentration, liquidity, honeypot pattern. 0 to 100 risk score. |
 | [**solana-whale-tracker**](https://github.com/blixtrade/solana-whale-tracker) | Big buys and sells on any token, net whale flow, and the wallets buying or dumping the most. |
+| [**memecoin-safety-score**](https://github.com/blixtrade/memecoin-safety-score) | One 0–99 sellability & safety score with plain facts: authorities, holders, bundles, dev record. |
+| [**memecoin-bundle-checker**](https://github.com/blixtrade/memecoin-bundle-checker) | Detect bundled pump.fun launches: same-block and next-block buyers and total bundled SOL. |
+| [**pumpfun-sniper-checker**](https://github.com/blixtrade/pumpfun-sniper-checker) | First buyers of any pump.fun coin in order: SOL paid, supply share, and slots after launch. |
+| [**pumpfun-dev-checker**](https://github.com/blixtrade/pumpfun-dev-checker) | Check the dev behind any pump.fun coin: past launches, graduation rate, and whether they sold. |
+| [**pumpfun-bonding-curve**](https://github.com/blixtrade/pumpfun-bonding-curve) | Bonding curve progress bar, SOL left to graduate, and migration status for pump.fun and launchpads. |
+| [**memecoin-copycat-checker**](https://github.com/blixtrade/memecoin-copycat-checker) | List every coin sharing a ticker or name, oldest first, so you spot copycats before buying. |
 
-### Find coins
+### Find coins & alerts
 
 | Tool | What it does |
 |---|---|
 | [**pump-fun-tracker**](https://github.com/blixtrade/pump-fun-tracker) | Every new pump.fun launch, live in your terminal, with dev buy filters and graduations. |
+| [**pumpfun-new-tokens**](https://github.com/blixtrade/pumpfun-new-tokens) | Stream new pump.fun tokens with `--watch` or import as a Node library. |
 | [**solana-memecoin-screener**](https://github.com/blixtrade/solana-memecoin-screener) | Screen trending, new and boosted Solana memecoins by liquidity, market cap, volume, age and buyers. |
+| [**memecoin-scanner**](https://github.com/blixtrade/memecoin-scanner) | Watch every new pump.fun launch and flag risky authorities, top-10 concentration, and serial devs. |
 | [**memecoin-alert-bot**](https://github.com/blixtrade/memecoin-alert-bot) | pump.fun launch and graduation alerts in Telegram and Discord, with copycat and concentration filters. |
+| [**pumpfun-sniper-alerts**](https://github.com/blixtrade/pumpfun-sniper-alerts) | Terminal alerts the second a dev with a winning graduation track record launches a new coin. |
+| [**pumpfun-discord-alerts**](https://github.com/blixtrade/pumpfun-discord-alerts) | Zero-dependency Discord webhook alerts for new pump.fun launches and graduations. |
+| [**memecoin-telegram-bot**](https://github.com/blixtrade/memecoin-telegram-bot) | Group-chat Telegram bot: `/price`, `/safety`, `/holders`, `/dev` and `/new` for any Solana coin. |
 
-### Follow wallets
+### Follow wallets & portfolios
 
 | Tool | What it does |
 |---|---|
 | [**solana-wallet-tracker**](https://github.com/blixtrade/solana-wallet-tracker) | Watch any wallets and see every memecoin buy and sell, with Discord alerts. Built for copy trading. |
+| [**smart-money-tracker**](https://github.com/blixtrade/smart-money-tracker) | Follow smart-money wallets and stream their buys and sells live in your terminal. |
 | [**solana-pnl-tracker**](https://github.com/blixtrade/solana-pnl-tracker) | Realized profit, open positions, win rate and ROI for any wallet, from its on-chain trades. |
+| [**memecoin-portfolio-tracker**](https://github.com/blixtrade/memecoin-portfolio-tracker) | Every pump.fun and launchpad coin a wallet holds, live USD values, and total portfolio worth. |
 
-### Practise and automate
+### SDKs, MCP & practice
 
 | Tool | What it does |
 |---|---|
+| [**memecoin-api**](https://github.com/blixtrade/memecoin-api) | Zero-dependency JavaScript SDK for 88 memecoin & crypto endpoints plus live WebSocket stream. |
+| [**memecoin-api-python**](https://github.com/blixtrade/memecoin-api-python) | Python stdlib-only SDK for 88 memecoin & crypto endpoints. |
+| [**pumpfun-api**](https://github.com/blixtrade/pumpfun-api) | Focused JavaScript client for pump.fun launches, curves, holders, snipers, bundles, and stream. |
+| [**memecoin-mcp-server**](https://github.com/blixtrade/memecoin-mcp-server) | MCP server for Claude, Cursor and Windsurf with full memecoinapi.com research tools. |
+| [**pump-fun-mcp**](https://github.com/blixtrade/pump-fun-mcp) | Standalone zero-key MCP server giving AI assistants six Solana memecoin research tools. |
 | [**memecoin-paper-trading**](https://github.com/blixtrade/memecoin-paper-trading) | Trade with fake SOL at real Jupiter prices, including price impact. |
-| [**pump-fun-mcp**](https://github.com/blixtrade/pump-fun-mcp) | MCP server: give Claude, Cursor and other AI assistants six Solana memecoin research tools. |
 
 ---
 
@@ -54,14 +71,14 @@ Every tool has its own page, plus live bubble maps you can open without installi
 
 ### Want to contribute?
 
-Every tool here is plain Node.js 22 with **zero dependencies**. No `npm install`, no API keys, no accounts. Clone it, run `npm test` offline, and you are set up.
+Every repo here is tiny and **zero-dependency** (Node.js 20/22+ or Python 3.10+ stdlib). Clone it, run `npm test` (or `python -m unittest`) offline, and you are set up.
 
 - **[Browse every open good first issue →](https://github.com/search?q=org%3Ablixtrade+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues)**
 - **[Browse the bigger pieces (help wanted) →](https://github.com/search?q=org%3Ablixtrade+is%3Aissue+is%3Aopen+label%3A%22help+wanted%22&type=issues)**
 
-Each issue names the exact files and lines to change and ends with a **Done when** line, so you know when you are finished. Comment to claim one and it is yours. Pull requests are reviewed the same day, and every repo has a pinned **Contributors wanted: start here** issue if you would rather browse per project.
+Each issue names the exact files and lines to change and ends with a **Done when** section, so you know when you are finished. Comment to claim one and it is yours. Every repo also has a **Contributors wanted: start here** issue if you would rather browse per project.
 
-First open-source contribution? These are a good place to start, and nobody will mind the questions.
+First open-source contribution? These are a great place to start, and questions are always welcome.
 
 ---
 
