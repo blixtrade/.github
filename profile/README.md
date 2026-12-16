@@ -80,6 +80,14 @@ Each issue names the exact files and lines to change and ends with a **Done when
 
 First open-source contribution? These are a great place to start, and questions are always welcome.
 
+### Contributors
+
+Big thanks to everyone who has shipped merged pull requests across `@blixtrade`:
+
+[@luckey8031](https://github.com/luckey8031) · [@s1reyash](https://github.com/s1reyash) · [@ashenthefox](https://github.com/ashenthefox) · [@rayulumukku](https://github.com/rayulumukku) · [@Dani-Google](https://github.com/Dani-Google) · [@ktwu1997](https://github.com/ktwu1997) · [@vallevanessa](https://github.com/vallevanessa) · [@pranaykhodade1922-dot](https://github.com/pranaykhodade1922-dot) · [@PurabBehki](https://github.com/PurabBehki) · [@wilsonccccc](https://github.com/wilsonccccc)
+
+Ship a merged PR on any repo here and get **credited in the release notes, listed above, and invited to join `@blixtrade` as a community org member** (so the Blix Trade badge shows on your GitHub profile).
+
 ---
 
 ### Want it all in one place?
