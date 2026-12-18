@@ -27,6 +27,7 @@ Zero runtime dependencies, offline test suites, MIT licensed.</p>
 | [**pumpfun-dev-checker**](https://github.com/blixtrade/pumpfun-dev-checker) | Check the dev behind any pump.fun coin: past launches, graduation rate, and whether they sold. |
 | [**pumpfun-bonding-curve**](https://github.com/blixtrade/pumpfun-bonding-curve) | Bonding curve progress bar, SOL left to graduate, and migration status for pump.fun and launchpads. |
 | [**memecoin-copycat-checker**](https://github.com/blixtrade/memecoin-copycat-checker) | List every coin sharing a ticker or name, oldest first, so you spot copycats before buying. |
+| [**memecoin-holders**](https://github.com/blixtrade/memecoin-holders) | Top 20 holders of any Solana memecoin with supply share, top 10/20/dev concentration, and curve/pool wallets flagged. |
 
 ### Find coins & alerts
 
@@ -35,6 +36,7 @@ Zero runtime dependencies, offline test suites, MIT licensed.</p>
 | [**pump-fun-tracker**](https://github.com/blixtrade/pump-fun-tracker) | Every new pump.fun launch, live in your terminal, with dev buy filters and graduations. |
 | [**pumpfun-new-tokens**](https://github.com/blixtrade/pumpfun-new-tokens) | Stream new pump.fun tokens with `--watch` or import as a Node library. |
 | [**solana-memecoin-screener**](https://github.com/blixtrade/solana-memecoin-screener) | Screen trending, new and boosted Solana memecoins by liquidity, market cap, volume, age and buyers. |
+| [**memecoin-trending**](https://github.com/blixtrade/memecoin-trending) | Trending memecoins, top gainers, losers, top volume and organic (non-bot) volume over 5m, 1h, 6h or 24h. |
 | [**memecoin-scanner**](https://github.com/blixtrade/memecoin-scanner) | Watch every new pump.fun launch and flag risky authorities, top-10 concentration, and serial devs. |
 | [**memecoin-alert-bot**](https://github.com/blixtrade/memecoin-alert-bot) | pump.fun launch and graduation alerts in Telegram and Discord, with copycat and concentration filters. |
 | [**pumpfun-sniper-alerts**](https://github.com/blixtrade/pumpfun-sniper-alerts) | Terminal alerts the second a dev with a winning graduation track record launches a new coin. |
@@ -84,7 +86,7 @@ First open-source contribution? These are a great place to start, and questions 
 
 Big thanks to everyone who has shipped merged pull requests across `@blixtrade`:
 
-[@luckey8031](https://github.com/luckey8031) · [@s1reyash](https://github.com/s1reyash) · [@ashenthefox](https://github.com/ashenthefox) · [@rayulumukku](https://github.com/rayulumukku) · [@Dani-Google](https://github.com/Dani-Google) · [@ktwu1997](https://github.com/ktwu1997) · [@vallevanessa](https://github.com/vallevanessa) · [@pranaykhodade1922-dot](https://github.com/pranaykhodade1922-dot) · [@PurabBehki](https://github.com/PurabBehki) · [@wilsonccccc](https://github.com/wilsonccccc)
+[@luckey8031](https://github.com/luckey8031) · [@s1reyash](https://github.com/s1reyash) · [@ashenthefox](https://github.com/ashenthefox) · [@rayulumukku](https://github.com/rayulumukku) · [@Dani-Google](https://github.com/Dani-Google) · [@ktwu1997](https://github.com/ktwu1997) · [@vallevanessa](https://github.com/vallevanessa) · [@pranaykhodade1922-dot](https://github.com/pranaykhodade1922-dot) · [@PurabBehki](https://github.com/PurabBehki) · [@wilsonccccc](https://github.com/wilsonccccc) · [@medlabib](https://github.com/medlabib) · [@amshivang](https://github.com/amshivang) · [@Srinikeshj](https://github.com/Srinikeshj) · [@haseemajaz](https://github.com/haseemajaz) · [@Brilliancoder](https://github.com/Brilliancoder) · [@muhammaddani](https://github.com/muhammaddani) · [@harshacreate](https://github.com/harshacreate) · [@Prakash-codeMaker](https://github.com/Prakash-codeMaker) · [@techkayacodes](https://github.com/techkayacodes)
 
 Ship a merged PR on any repo here and get **credited in the release notes, listed above, and invited to join `@blixtrade` as a community org member** (so the Blix Trade badge shows on your GitHub profile).
 
