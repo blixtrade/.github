@@ -14,6 +14,17 @@ Zero runtime dependencies, offline test suites, MIT licensed — published on <a
 
 ---
 
+### Start here — Flagship tools
+
+| Flagship | One-command install | Why star it |
+|---|---|---|
+| [**solana-rug-checker**](https://github.com/blixtrade/solana-rug-checker) | `npx -y solana-rug-checker <mint>` | 0–100 rug risk score: authorities, Token-2022 traps, on-chain holders, liquidity. Zero API keys. |
+| [**memecoin-mcp-server**](https://github.com/blixtrade/memecoin-mcp-server) | `npx -y memecoin-mcp-server` | Full MCP server for Claude, Cursor & Windsurf (hosted or stdio). |
+| [**@blixtrade/pump-fun-mcp**](https://github.com/blixtrade/pump-fun-mcp) | `npx -y @blixtrade/pump-fun-mcp` | Standalone zero-key MCP server with 6 Solana memecoin tools. |
+| [**@blixtrade/memecoin-api**](https://github.com/blixtrade/memecoin-api) | `npm install @blixtrade/memecoin-api` | Zero-dependency JS SDK for 88 memecoin & crypto endpoints + live WebSocket stream. |
+
+---
+
 ### Research a coin
 
 | Tool | What it does |
