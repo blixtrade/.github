@@ -6,7 +6,7 @@
 
 <p align="center"><b>Free, open-source tools & SDKs for Solana memecoin and pump.fun traders.</b><br>
 Bubble maps, rug & bundle checks, wallet and whale tracking, PnL, screeners, alert bots, SDKs and MCP servers.<br>
-Zero runtime dependencies, offline test suites, MIT licensed.</p>
+Zero runtime dependencies, offline test suites, MIT licensed — published on <a href="https://www.npmjs.com/org/blixtrade">npm</a> (<code>npx -y solana-rug-checker &lt;mint&gt;</code>).</p>
 
 <p align="center">
   <a href="https://blixvip.com/?utm_source=github&utm_medium=org-profile"><b>Open BLIX, the Solana memecoin terminal (0% trading fees) →</b></a>
