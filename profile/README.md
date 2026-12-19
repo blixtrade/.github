@@ -6,7 +6,7 @@
 
 <p align="center"><b>Free, open-source tools & SDKs for Solana memecoin and pump.fun traders.</b><br>
 Bubble maps, rug & bundle checks, wallet and whale tracking, PnL, screeners, alert bots, SDKs and MCP servers.<br>
-Zero runtime dependencies, offline test suites, MIT licensed — published on <a href="https://www.npmjs.com/org/blixtrade">npm</a> (<code>npx -y solana-rug-checker &lt;mint&gt;</code>).</p>
+Zero runtime dependencies, offline `--demo` &amp; test suites, MIT licensed — published on <a href="https://www.npmjs.com/org/blixtrade">npm</a> (<code>npx -y solana-rug-checker &lt;mint&gt;</code>).</p>
 
 <p align="center">
   <a href="https://blixvip.com/?utm_source=github&utm_medium=org-profile"><b>Open BLIX, the Solana memecoin terminal (0% trading fees) →</b></a>
@@ -32,6 +32,7 @@ Zero runtime dependencies, offline test suites, MIT licensed — published on <a
 | [**solana-bubble-map**](https://github.com/blixtrade/solana-bubble-map) | Holder bubble map: top holders sized by supply, linked wallets grouped by shared funder. Spot bundles and insiders. |
 | [**solana-rug-checker**](https://github.com/blixtrade/solana-rug-checker) | Rug pull scanner: mint and freeze authority, Token-2022 traps, holder concentration, liquidity, honeypot pattern. 0 to 100 risk score. |
 | [**solana-whale-tracker**](https://github.com/blixtrade/solana-whale-tracker) | Big buys and sells on any token, net whale flow, and the wallets buying or dumping the most. |
+| [**memecoin-honeypot-checker**](https://github.com/blixtrade/memecoin-honeypot-checker) | Quote a 0.1 SOL buy and selling it straight back to verify sellability and round-trip cost. |
 | [**memecoin-safety-score**](https://github.com/blixtrade/memecoin-safety-score) | One 0–99 sellability & safety score with plain facts: authorities, holders, bundles, dev record. |
 | [**memecoin-bundle-checker**](https://github.com/blixtrade/memecoin-bundle-checker) | Detect bundled pump.fun launches: same-block and next-block buyers and total bundled SOL. |
 | [**pumpfun-sniper-checker**](https://github.com/blixtrade/pumpfun-sniper-checker) | First buyers of any pump.fun coin in order: SOL paid, supply share, and slots after launch. |
