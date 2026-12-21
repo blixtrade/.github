@@ -6,7 +6,7 @@
 
 <p align="center"><b>Free, open-source tools & SDKs for Solana memecoin and pump.fun traders.</b><br>
 Bubble maps, rug & bundle checks, wallet and whale tracking, PnL, screeners, alert bots, SDKs and MCP servers.<br>
-Zero runtime dependencies, offline `--demo` &amp; test suites, MIT licensed — published on <a href="https://www.npmjs.com/org/blixtrade">npm</a> (<code>npx -y solana-rug-checker &lt;mint&gt;</code>).</p>
+Zero runtime dependencies, TypeScript types (`index.d.ts`), offline `--demo` &amp; zero-key `--free` modes, MIT licensed — published on <a href="https://www.npmjs.com/org/blixtrade">npm</a> (<code>npx -y solana-rug-checker &lt;mint&gt;</code>).</p>
 
 <p align="center">
   <a href="https://blixvip.com/?utm_source=github&utm_medium=org-profile"><b>Open BLIX, the Solana memecoin terminal (0% trading fees) →</b></a>
@@ -39,7 +39,8 @@ Zero runtime dependencies, offline `--demo` &amp; test suites, MIT licensed — 
 | [**pumpfun-dev-checker**](https://github.com/blixtrade/pumpfun-dev-checker) | Check the dev behind any pump.fun coin: past launches, graduation rate, and whether they sold. |
 | [**pumpfun-bonding-curve**](https://github.com/blixtrade/pumpfun-bonding-curve) | Bonding curve progress bar, SOL left to graduate, and migration status for pump.fun and launchpads. |
 | [**memecoin-copycat-checker**](https://github.com/blixtrade/memecoin-copycat-checker) | List every coin sharing a ticker or name, oldest first, so you spot copycats before buying. |
-| [**memecoin-holders**](https://github.com/blixtrade/memecoin-holders) | Top 20 holders of any Solana memecoin with supply share, top 10/20/dev concentration, and curve/pool wallets flagged. |
+| [**memecoin-holders**](https://github.com/blixtrade/memecoin-holders) | Top 20 holders of any Solana memecoin with supply share, top 10/20/dev concentration, and curve/pool wallets flagged (`--free` public RPC mode). |
+| [**memecoin-price**](https://github.com/blixtrade/memecoin-price) | Live price of any Solana memecoin in USD and SOL (or batch up to 50 coins), with zero-key `--free` DexScreener mode. |
 
 ### Find coins & alerts
 
@@ -54,6 +55,8 @@ Zero runtime dependencies, offline `--demo` &amp; test suites, MIT licensed — 
 | [**pumpfun-sniper-alerts**](https://github.com/blixtrade/pumpfun-sniper-alerts) | Terminal alerts the second a dev with a winning graduation track record launches a new coin. |
 | [**pumpfun-discord-alerts**](https://github.com/blixtrade/pumpfun-discord-alerts) | Zero-dependency Discord webhook alerts for new pump.fun launches and graduations. |
 | [**memecoin-telegram-bot**](https://github.com/blixtrade/memecoin-telegram-bot) | Group-chat Telegram bot: `/price`, `/safety`, `/holders`, `/dev` and `/new` for any Solana coin. |
+| [**pumpfun-stream**](https://github.com/blixtrade/pumpfun-stream) | Live WebSocket stream and recent HTTP feed for pump.fun launches, graduations, and trades. |
+| [**pumpfun-graduation-tracker**](https://github.com/blixtrade/pumpfun-graduation-tracker) | Track pump.fun coins closest to graduating and freshly migrated pools in real time. |
 
 ### Follow wallets & portfolios
 
@@ -63,6 +66,7 @@ Zero runtime dependencies, offline `--demo` &amp; test suites, MIT licensed — 
 | [**smart-money-tracker**](https://github.com/blixtrade/smart-money-tracker) | Follow smart-money wallets and stream their buys and sells live in your terminal. |
 | [**solana-pnl-tracker**](https://github.com/blixtrade/solana-pnl-tracker) | Realized profit, open positions, win rate and ROI for any wallet, from its on-chain trades. |
 | [**memecoin-portfolio-tracker**](https://github.com/blixtrade/memecoin-portfolio-tracker) | Every pump.fun and launchpad coin a wallet holds, live USD values, and total portfolio worth. |
+| [**memecoin-wallet-pnl**](https://github.com/blixtrade/memecoin-wallet-pnl) | Realized & unrealized PnL, win rate, and top trades for any Solana memecoin wallet. |
 
 ### SDKs, MCP & practice
 
@@ -98,7 +102,7 @@ First open-source contribution? These are a great place to start, and questions 
 
 Big thanks to everyone who has shipped merged pull requests across `@blixtrade`:
 
-[@luckey8031](https://github.com/luckey8031) · [@s1reyash](https://github.com/s1reyash) · [@ashenthefox](https://github.com/ashenthefox) · [@rayulumukku](https://github.com/rayulumukku) · [@Dani-Google](https://github.com/Dani-Google) · [@ktwu1997](https://github.com/ktwu1997) · [@vallevanessa](https://github.com/vallevanessa) · [@pranaykhodade1922-dot](https://github.com/pranaykhodade1922-dot) · [@PurabBehki](https://github.com/PurabBehki) · [@wilsonccccc](https://github.com/wilsonccccc) · [@medlabib](https://github.com/medlabib) · [@amshivang](https://github.com/amshivang) · [@Srinikeshj](https://github.com/Srinikeshj) · [@haseemajaz](https://github.com/haseemajaz) · [@Brilliancoder](https://github.com/Brilliancoder) · [@muhammaddani](https://github.com/muhammaddani) · [@harshacreate](https://github.com/harshacreate) · [@Prakash-codeMaker](https://github.com/Prakash-codeMaker) · [@techkayacodes](https://github.com/techkayacodes) · [@lawswit](https://github.com/lawswit) · [@supriya150207](https://github.com/supriya150207) · [@rushabh1328-max](https://github.com/rushabh1328-max)
+[@luckey8031](https://github.com/luckey8031) · [@s1reyash](https://github.com/s1reyash) · [@ashenthefox](https://github.com/ashenthefox) · [@rayulumukku](https://github.com/rayulumukku) · [@Dani-Google](https://github.com/Dani-Google) · [@ktwu1997](https://github.com/ktwu1997) · [@vallevanessa](https://github.com/vallevanessa) · [@pranaykhodade1922-dot](https://github.com/pranaykhodade1922-dot) · [@PurabBehki](https://github.com/PurabBehki) · [@wilsonccccc](https://github.com/wilsonccccc) · [@medlabib](https://github.com/medlabib) · [@amshivang](https://github.com/amshivang) · [@Srinikeshj](https://github.com/Srinikeshj) · [@haseemajaz](https://github.com/haseemajaz) · [@Brilliancoder](https://github.com/Brilliancoder) · [@muhammaddani](https://github.com/muhammaddani) · [@harshacreate](https://github.com/harshacreate) · [@Prakash-codeMaker](https://github.com/Prakash-codeMaker) · [@techkayacodes](https://github.com/techkayacodes) · [@lawswit](https://github.com/lawswit) · [@supriya150207](https://github.com/supriya150207) · [@rushabh1328-max](https://github.com/rushabh1328-max) · [@Divyanshgupta2580](https://github.com/Divyanshgupta2580) · [@dharamdan01](https://github.com/dharamdan01) · [@rajvveer](https://github.com/rajvveer) · [@lucas-brito-dev8](https://github.com/lucas-brito-dev8)
 
 Ship a merged PR on any repo here and get **credited in the release notes, listed above, and invited to join `@blixtrade` as a community org member** (so the Blix Trade badge shows on your GitHub profile).
 
