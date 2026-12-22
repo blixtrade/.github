@@ -4,13 +4,28 @@
 
 <h1 align="center">Blix Trade</h1>
 
-<p align="center"><b>Free, open-source tools & SDKs for Solana memecoin and pump.fun traders.</b><br>
-Bubble maps, rug & bundle checks, wallet and whale tracking, PnL, screeners, alert bots, SDKs and MCP servers.<br>
-Zero runtime dependencies, TypeScript types (`index.d.ts`), offline `--demo` &amp; zero-key `--free` modes, MIT licensed — published on <a href="https://www.npmjs.com/org/blixtrade">npm</a> (<code>npx -y solana-rug-checker &lt;mint&gt;</code>).</p>
+<p align="center"><b>Free, open-source multi-chain rug checkers, memecoin tools &amp; SDKs.</b><br>
+Rug &amp; honeypot scanners for Solana, BNB, Robinhood Chain, Base, Ethereum, Sui &amp; TON — plus bubble maps, wallet/whale tracking, PnL, screeners, alert bots, SDKs and MCP servers.<br>
+Zero runtime dependencies, TypeScript types (<code>index.d.ts</code>), offline tests, MIT licensed — published on <a href="https://www.npmjs.com/org/blixtrade">npm</a> (<code>npx -y solana-rug-checker &lt;mint&gt;</code>).</p>
 
 <p align="center">
   <a href="https://blixvip.com/?utm_source=github&utm_medium=org-profile"><b>Open BLIX, the Solana memecoin terminal (0% trading fees) →</b></a>
 </p>
+
+---
+
+### Multi-Chain Rug Checkers (All Chains)
+
+Zero-dependency, zero-API-key rug pull & honeypot scanners with 0–100 risk scores, `--json` / `--csv` output, and `--fail-on` CI/bot exit gating:
+
+| Repo | Chains & Coverage |
+|---|---|
+| [**multichain-rug-checker**](https://github.com/blixtrade/multichain-rug-checker) | **All-in-one 15+ chains**: ETH, BNB, Base, Arbitrum, Optimism, Polygon, Avalanche, Linea, Blast, Sonic, Berachain, **Robinhood Chain**, Solana, Sui & TON with auto-chain detection. |
+| [**bnb-rug-checker**](https://github.com/blixtrade/bnb-rug-checker) | **BNB Smart Chain (BSC / BEP-20)** & Four.meme: live buy/sell tax simulation, honeypot check, mint/proxy/blacklist, LP lock & BSC RPC inspection. |
+| [**robinhood-rug-checker**](https://github.com/blixtrade/robinhood-rug-checker) | **Robinhood Chain (Mainnet 4663 & Testnet 46630)**: direct RPC EVM bytecode disassembly, EIP-1967 proxy slot reads, ownership/pause & Blockscout holders. |
+| [**solana-rug-checker**](https://github.com/blixtrade/solana-rug-checker) | **Solana & pump.fun**: mint & freeze authorities, Token-2022 traps, holder concentration, liquidity, `--batch-file` & `--csv`. |
+| [**base-rug-checker**](https://github.com/blixtrade/base-rug-checker) | **Base (Chain ID 8453)**: Clanker, Virtuals, Aerodrome & Uniswap honeypot simulation, taxes, LP lock & Base RPC checks. |
+| [**eth-rug-checker**](https://github.com/blixtrade/eth-rug-checker) | **Ethereum Mainnet (ERC-20)**: Uniswap honeypot simulation, buy/sell taxes, owner privileges, LP lock & Ethereum RPC checks. |
 
 ---
 
@@ -102,7 +117,7 @@ First open-source contribution? These are a great place to start, and questions 
 
 Big thanks to everyone who has shipped merged pull requests across `@blixtrade`:
 
-[@luckey8031](https://github.com/luckey8031) · [@s1reyash](https://github.com/s1reyash) · [@ashenthefox](https://github.com/ashenthefox) · [@rayulumukku](https://github.com/rayulumukku) · [@Dani-Google](https://github.com/Dani-Google) · [@ktwu1997](https://github.com/ktwu1997) · [@vallevanessa](https://github.com/vallevanessa) · [@pranaykhodade1922-dot](https://github.com/pranaykhodade1922-dot) · [@PurabBehki](https://github.com/PurabBehki) · [@wilsonccccc](https://github.com/wilsonccccc) · [@medlabib](https://github.com/medlabib) · [@amshivang](https://github.com/amshivang) · [@Srinikeshj](https://github.com/Srinikeshj) · [@haseemajaz](https://github.com/haseemajaz) · [@Brilliancoder](https://github.com/Brilliancoder) · [@muhammaddani](https://github.com/muhammaddani) · [@harshacreate](https://github.com/harshacreate) · [@Prakash-codeMaker](https://github.com/Prakash-codeMaker) · [@techkayacodes](https://github.com/techkayacodes) · [@lawswit](https://github.com/lawswit) · [@supriya150207](https://github.com/supriya150207) · [@rushabh1328-max](https://github.com/rushabh1328-max) · [@Divyanshgupta2580](https://github.com/Divyanshgupta2580) · [@dharamdan01](https://github.com/dharamdan01) · [@rajvveer](https://github.com/rajvveer) · [@lucas-brito-dev8](https://github.com/lucas-brito-dev8)
+[@luckey8031](https://github.com/luckey8031) · [@s1reyash](https://github.com/s1reyash) · [@ashenthefox](https://github.com/ashenthefox) · [@rayulumukku](https://github.com/rayulumukku) · [@Dani-Google](https://github.com/Dani-Google) · [@ktwu1997](https://github.com/ktwu1997) · [@vallevanessa](https://github.com/vallevanessa) · [@pranaykhodade1922-dot](https://github.com/pranaykhodade1922-dot) · [@PurabBehki](https://github.com/PurabBehki) · [@wilsonccccc](https://github.com/wilsonccccc) · [@medlabib](https://github.com/medlabib) · [@amshivang](https://github.com/amshivang) · [@Srinikeshj](https://github.com/Srinikeshj) · [@haseemajaz](https://github.com/haseemajaz) · [@Brilliancoder](https://github.com/Brilliancoder) · [@muhammaddani](https://github.com/muhammaddani) · [@harshacreate](https://github.com/harshacreate) · [@Prakash-codeMaker](https://github.com/Prakash-codeMaker) · [@techkayacodes](https://github.com/techkayacodes) · [@lawswit](https://github.com/lawswit) · [@supriya150207](https://github.com/supriya150207) · [@rushabh1328-max](https://github.com/rushabh1328-max) · [@Divyanshgupta2580](https://github.com/Divyanshgupta2580) · [@dharamdan01](https://github.com/dharamdan01) · [@rajvveer](https://github.com/rajvveer) · [@lucas-brito-dev8](https://github.com/lucas-brito-dev8) · [@ZweeTy23](https://github.com/ZweeTy23) · [@elmehdibajji45-lang](https://github.com/elmehdibajji45-lang) · [@amritansha4-ship](https://github.com/amritansha4-ship)
 
 Ship a merged PR on any repo here and get **credited in the release notes, listed above, and invited to join `@blixtrade` as a community org member** (so the Blix Trade badge shows on your GitHub profile).
 
