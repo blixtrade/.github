@@ -14,6 +14,19 @@ Zero runtime dependencies, TypeScript types (<code>index.d.ts</code>), offline t
 
 ---
 
+### Multi-Chain DeFi, Perps, Gas & Wallet Tools (Zero API Keys · MCP Ready)
+
+Built for **Ethereum, Base, BNB, Arbitrum, Optimism, Polygon, Avalanche, Hyperliquid, Solana, Sui & TON** — zero dependencies, zero API keys, and native `--mcp` servers for Claude Desktop & Cursor:
+
+| Repo | Chains & Coverage |
+|---|---|
+| [**hyperliquid-mcp**](https://github.com/blixtrade/hyperliquid-mcp) | **Hyperliquid Perps & Spot**: 230+ perp markets, funding APR scanner, L2 depth/spread, whale positions, liquidation prices, fills & 6 MCP tools. |
+| [**multichain-wallet-tracker**](https://github.com/blixtrade/multichain-wallet-tracker) | **9-Chain Portfolio Scanner**: scan any `0x…` wallet across ETH, Base, Arbitrum, Optimism, Polygon, BSC & Avalanche in parallel — plus Solana & TON. |
+| [**multichain-token-screener**](https://github.com/blixtrade/multichain-token-screener) | **15+ Chain DEX Screener**: live trending/boosted pairs, cross-chain search & liquidity/volume/age filters + MCP server. |
+| [**evm-gas-tracker**](https://github.com/blixtrade/evm-gas-tracker) | **10-Chain EIP-1559 Gas & USD Cost Estimator**: live Gwei tiers + real USD transfer/ERC-20/DEX swap costs side-by-side + `--alert-below` gating. |
+
+---
+
 ### Multi-Chain Rug Checkers (All Chains)
 
 Zero-dependency, zero-API-key rug pull & honeypot scanners with **native `--mcp` servers (Claude/Cursor)**, 0–100 risk scores, standalone dark `--html` & `--md` audit reports, `--batch-file` parallel scans, Discord `--webhook` alerts, multi-RPC failover, and `--fail-on` CI/bot exit gating:
