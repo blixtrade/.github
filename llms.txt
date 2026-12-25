@@ -1,0 +1,35 @@
+# Blix Trade — Open-Source Multi-Chain Crypto Toolkit
+
+> Free, zero-dependency, zero-API-key CLI tools, SDKs, and 11 native MCP servers across 16+ blockchains (Ethereum, Base, BNB, Arbitrum, Optimism, Polygon, Avalanche, Hyperliquid, Robinhood Chain, Solana, Sui, TON).
+
+- Website & Live 16-Chain Browser Rug Checker: https://blixtrade.github.io
+- GitHub Organization (45+ repos): https://github.com/blixtrade
+- Memecoin API & Hosted MCP: https://memecoinapi.com
+- BLIX Terminal: https://blixvip.com
+- Community Discord: https://discord.gg/grokbot
+
+## Flagship Multi-Chain Tools (Zero API Keys · Native MCP Servers)
+
+- [multichain-rug-checker](https://github.com/blixtrade/multichain-rug-checker): 16-chain rug pull & honeypot scanner + MCP server (ETH, BNB, Base, Arbitrum, Optimism, Polygon, Avalanche, Linea, Blast, Sonic, Berachain, Robinhood Chain, Solana, Sui, TON). `npx -y github:blixtrade/multichain-rug-checker <address>`
+- [hyperliquid-mcp](https://github.com/blixtrade/hyperliquid-mcp): Hyperliquid perps & spot CLI + 6-tool MCP server (235+ markets, funding APR scanner, L2 depth, whale PnL). `npx -y github:blixtrade/hyperliquid-mcp funding`
+- [multichain-wallet-tracker](https://github.com/blixtrade/multichain-wallet-tracker): 9-chain parallel wallet portfolio scanner (ETH, Base, Arbitrum, Optimism, Polygon, BNB, Avalanche, Solana, TON) + MCP server.
+- [multichain-token-screener](https://github.com/blixtrade/multichain-token-screener): 15+ chain DEX screener (trending, boosted, cross-chain search, liquidity/volume filters) + MCP server.
+- [evm-gas-tracker](https://github.com/blixtrade/evm-gas-tracker): 10-chain EIP-1559 gas & real USD swap/transfer cost estimator + MCP server.
+- [bnb-rug-checker](https://github.com/blixtrade/bnb-rug-checker): BNB Smart Chain (56) / PancakeSwap / Four.meme rug checker + MCP server.
+- [base-rug-checker](https://github.com/blixtrade/base-rug-checker): Base (8453) / Clanker / Virtuals / Aerodrome / Uniswap rug checker + MCP server.
+- [eth-rug-checker](https://github.com/blixtrade/eth-rug-checker): Ethereum Mainnet (1) ERC-20 / Uniswap rug checker + MCP server.
+- [robinhood-rug-checker](https://github.com/blixtrade/robinhood-rug-checker): Robinhood Chain (4663 / 46630) direct RPC bytecode & proxy rug checker + MCP server.
+
+## Flagship Solana, pump.fun & SDK Tools
+
+- [solana-rug-checker](https://github.com/blixtrade/solana-rug-checker): Solana & pump.fun 0-100 rug risk scanner.
+- [solana-bubble-map](https://github.com/blixtrade/solana-bubble-map): Holder bubble map & insider cluster detector.
+- [pump-fun-mcp](https://github.com/blixtrade/pump-fun-mcp): Zero-key Solana & pump.fun MCP server for Claude/Cursor.
+- [memecoin-mcp-server](https://github.com/blixtrade/memecoin-mcp-server): Full Memecoin API MCP server (hosted at https://api.memecoinapi.com/mcp or stdio).
+- [memecoin-api](https://github.com/blixtrade/memecoin-api): Zero-dependency JS/TS SDK for 88 endpoints + WebSocket stream.
+- [memecoin-api-python](https://github.com/blixtrade/memecoin-api-python): Python stdlib-only SDK for 88 endpoints.
+- [pumpfun-api](https://github.com/blixtrade/pumpfun-api): Zero-dependency pump.fun JS client.
+
+## Full Catalog
+
+See https://blixtrade.github.io/llms-full.txt for all 45+ repositories, install commands, and MCP JSON configs.
