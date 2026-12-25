@@ -114,6 +114,19 @@ Each issue names the exact files and lines to change and ends with a **Done when
 
 First open-source contribution? These are a great place to start, and questions are always welcome.
 
+### Community Roles & Promotion Ladder
+
+Blix Trade is run with a transparent, merit-based contributor hierarchy:
+
+| Tier | GitHub Team | How you earn it | Permissions & Perks |
+|---|---|---|---|
+| **Contributor** | `@blixtrade/contributors` | 1 merged PR on any Blix Trade / Blix OSS repo | Org membership, Blix Trade GitHub profile badge, credited in release notes |
+| **Security / Rug Checkers** | `@blixtrade/rug-checkers` | Merged security/scanner PR on any rug checker | Triage access across all 6 multi-chain rug checker repos |
+| **Triage Lead** | `@blixtrade/triage-leads` | 2+ high-quality merged PRs across repos | Issue & PR triage access across the entire `blixtrade` org (label, assign, review) |
+| **Repo Maintainer** | Per-repo maintain | Sustained reviews, fixes & release leadership | Co-maintainer status with branch-protected release & review sign-off |
+
+**Current Triage Leads:** [@lawswit](https://github.com/lawswit) · [@haseemajaz](https://github.com/haseemajaz) · [@dharamdan01](https://github.com/dharamdan01) · [@daymanondev](https://github.com/daymanondev)
+
 ### Contributors
 
 Big thanks to everyone who has shipped merged pull requests across `@blixtrade`:
