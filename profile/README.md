@@ -1,15 +1,22 @@
 <p align="center">
-  <img src="https://blixvip.com/_pub/icon-180.png" width="88" alt="Blix Trade">
+  <img src="https://raw.githubusercontent.com/blixtrade/.github/main/assets/hero.svg" alt="Blix Trade — Multi-Chain Open-Source Crypto Toolkit" width="100%">
 </p>
 
-<h1 align="center">Blix Trade</h1>
-
-<p align="center"><b>Free, open-source multi-chain rug checkers, memecoin tools &amp; SDKs.</b><br>
-Rug &amp; honeypot scanners for Solana, BNB, Robinhood Chain, Base, Ethereum, Sui &amp; TON — plus bubble maps, wallet/whale tracking, PnL, screeners, alert bots, SDKs and MCP servers.<br>
-Zero runtime dependencies, TypeScript types (<code>index.d.ts</code>), offline tests, MIT licensed — published on <a href="https://www.npmjs.com/org/blixtrade">npm</a> (<code>npx -y solana-rug-checker &lt;mint&gt;</code>).</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Ethereum-627eea?style=for-the-badge&logo=ethereum&logoColor=white&labelColor=0b101b">
+  <img src="https://img.shields.io/badge/Base-0052ff?style=for-the-badge&logo=coinbase&logoColor=white&labelColor=0b101b">
+  <img src="https://img.shields.io/badge/BNB%20Chain-f3ba2f?style=for-the-badge&logo=binance&logoColor=black&labelColor=0b101b">
+  <img src="https://img.shields.io/badge/Solana-9945ff?style=for-the-badge&logo=solana&logoColor=white&labelColor=0b101b">
+  <img src="https://img.shields.io/badge/Hyperliquid-50e3c2?style=for-the-badge&labelColor=0b101b">
+  <img src="https://img.shields.io/badge/MCP%20Servers-11-8b5cf6?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=0b101b">
+  <img src="https://img.shields.io/badge/Dependencies-0-14f195?style=for-the-badge&labelColor=0b101b">
+</p>
 
 <p align="center">
-  <a href="https://blixvip.com/?utm_source=github&utm_medium=org-profile"><b>Open BLIX, the Solana memecoin terminal (0% trading fees) →</b></a>
+  <b><a href="https://blixtrade.github.io">🌐 Live Browser Rug Checker &amp; 45-Tool Hub</a></b> ·
+  <b><a href="https://blixvip.com/?utm_source=github&utm_medium=org-profile">⚡ Open BLIX Terminal (0% Fees)</a></b> ·
+  <b><a href="https://memecoinapi.com">🔌 Memecoin API</a></b> ·
+  <b><a href="https://github.com/search?q=org%3Ablixtrade+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues">🤝 Good First Issues</a></b>
 </p>
 
 ---
