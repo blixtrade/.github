@@ -19,11 +19,15 @@
 <p align="center">
   <b><a href="https://blixtrade.github.io">🌐 Live Browser Rug Checker &amp; 45-Tool Hub</a></b> ·
   <b><a href="https://blixvip.com/?utm_source=github&utm_medium=org-profile">⚡ Open BLIX Terminal (0% Fees)</a></b> ·
-  <b><a href="https://memecoinapi.com">🔌 Memecoin API</a></b> ·
+  <b><a href="https://memecoinapi.com/?utm_source=github&utm_medium=org-profile">🔌 Memecoin API (88 Endpoints)</a></b> ·
   <b><a href="https://github.com/search?q=org%3Ablixtrade+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues">🤝 Good First Issues</a></b>
 </p>
 
 ---
+
+<p align="center">
+  <b>Building a trading bot, scanner, or AI agent?</b> <a href="https://memecoinapi.com/?utm_source=github&utm_medium=org-profile"><b>memecoinapi.com</b></a> gives you 88 hosted Solana, pump.fun &amp; multi-chain endpoints + live WebSocket + hosted MCP. &nbsp;<a href="https://memecoinapi.com/keys?utm_source=github&utm_medium=org-profile"><b>Get an API key &rarr;</b></a>
+</p>
 
 ### Multi-Chain DeFi, Perps, Gas & Wallet Tools (Zero API Keys · MCP Ready)
 
@@ -164,5 +168,7 @@ Ship a merged PR on any repo here and get **credited in the release notes, liste
 ### Want it all in one place?
 
 These tools are small, honest versions of what **[BLIX](https://blixvip.com/tools?utm_source=github&utm_medium=org-profile)** does live: AI ratings on every pump.fun launch, narrative tracking, wallet and X tracking, holder ledgers and one-click trading with **0% fees**. Sign in with Google, nothing to install.
+
+Building bots, dashboards, or AI agents? Use **[memecoinapi.com](https://memecoinapi.com/?utm_source=github&utm_medium=org-profile-footer)** for 88 hosted Solana, pump.fun & multi-chain endpoints + live WebSocket + hosted MCP (**[get an API key →](https://memecoinapi.com/keys?utm_source=github&utm_medium=org-profile-footer)**).
 
 <sub>Not financial advice. Memecoins are extremely volatile; trade only what you can afford to lose.</sub>
