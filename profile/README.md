@@ -32,7 +32,7 @@
 > **All-in-One CLI & Super-MCP:** [**`blixtrade/blixtrade`**](https://github.com/blixtrade/blixtrade) — run `npx blixtrade rug|gas|screen|wallet|perps|tools|mcp` with zero dependencies & zero API keys.
 
 <!-- LIVE_STATS_START -->
-<p align="center"><b>46 Free Open-Source Tools</b> · <b>354★ Stars</b> · <b>93 Forks</b> · <b>132 Merged PRs</b> · <b>47+ Contributors</b> · <b>12 MCP Servers</b></p>
+<p align="center"><b>48 Free Open-Source Tools</b> · <b>354★ Stars</b> · <b>96 Forks</b> · <b>133 Merged PRs</b> · <b>47+ Contributors</b> · <b>12 MCP Servers</b></p>
 <!-- LIVE_STATS_END -->
 
 ### Multi-Chain DeFi, Perps, Gas & Wallet Tools (Zero API Keys · MCP Ready)
@@ -138,6 +138,8 @@ Zero-dependency, zero-API-key rug pull & honeypot scanners with **native `--mcp`
 |---|---|---:|
 | [**memecoin-launchpad-tracker**](https://github.com/blixtrade/memecoin-launchpad-tracker) | New coins from every Solana launchpad in one feed: pump.fun, LetsBonk, Bags, Believe, Moonshot, Meteora, Jup Studio and more, or just one. CLI and Node library. Powered by memecoinapi.com. | ★0 |
 | [**pumpfun-creator-fees**](https://github.com/blixtrade/pumpfun-creator-fees) | Check how much SOL in pump.fun creator fees (creator rewards) a wallet has not claimed yet, on the bonding curve and PumpSwap, read on chain. Powered by memecoinapi.com. | ★0 |
+| [**solana-token-meta**](https://github.com/blixtrade/solana-token-meta) | Decode SPL Token and Token-2022 mints, TLV extensions, Metaplex metadata, and authority risk flags in one RPC call. Zero dependencies. | ★0 |
+| [**solana-tx-parse**](https://github.com/blixtrade/solana-tx-parse) | Zero-dependency Solana transaction parser for legacy, v0 (ALT), and v1 transactions: fees, compute budget, errors, transfers, balance deltas, swaps. | ★0 |
 <!-- AUTO_TOOLS_END -->
 
 ### Website
