@@ -29,6 +29,12 @@
   <b>Building a trading bot, scanner, or AI agent?</b> <a href="https://memecoinapi.com/?utm_source=github&utm_medium=org-profile"><b>memecoinapi.com</b></a> gives you 88 hosted Solana, pump.fun &amp; multi-chain endpoints + live WebSocket + hosted MCP. &nbsp;<a href="https://memecoinapi.com/keys?utm_source=github&utm_medium=org-profile"><b>Get an API key &rarr;</b></a>
 </p>
 
+> **All-in-One CLI & Super-MCP:** [**`blixtrade/blixtrade`**](https://github.com/blixtrade/blixtrade) — run `npx blixtrade rug|gas|screen|wallet|perps|tools|mcp` with zero dependencies & zero API keys.
+
+<!-- LIVE_STATS_START -->
+<p align="center"><b>46 Free Open-Source Tools</b> · <b>354★ Stars</b> · <b>93 Forks</b> · <b>132 Merged PRs</b> · <b>47+ Contributors</b> · <b>12 MCP Servers</b></p>
+<!-- LIVE_STATS_END -->
+
 ### Multi-Chain DeFi, Perps, Gas & Wallet Tools (Zero API Keys · MCP Ready)
 
 Built for **Ethereum, Base, BNB, Arbitrum, Optimism, Polygon, Avalanche, Hyperliquid, Solana, Sui & TON** — zero dependencies, zero API keys, and native `--mcp` servers for Claude Desktop & Cursor:
@@ -125,6 +131,15 @@ Zero-dependency, zero-API-key rug pull & honeypot scanners with **native `--mcp`
 
 ---
 
+<!-- AUTO_TOOLS_START -->
+### Latest Ecosystem Additions
+
+| Repo | Description | Stars |
+|---|---|---:|
+| [**memecoin-launchpad-tracker**](https://github.com/blixtrade/memecoin-launchpad-tracker) | New coins from every Solana launchpad in one feed: pump.fun, LetsBonk, Bags, Believe, Moonshot, Meteora, Jup Studio and more, or just one. CLI and Node library. Powered by memecoinapi.com. | ★0 |
+| [**pumpfun-creator-fees**](https://github.com/blixtrade/pumpfun-creator-fees) | Check how much SOL in pump.fun creator fees (creator rewards) a wallet has not claimed yet, on the bonding curve and PumpSwap, read on chain. Powered by memecoinapi.com. | ★0 |
+<!-- AUTO_TOOLS_END -->
+
 ### Website
 
 Every tool has its own page, plus live bubble maps you can open without installing anything: **[blixtrade.github.io](https://blixtrade.github.io)**
@@ -159,7 +174,9 @@ Blix Trade is run with a transparent, merit-based contributor hierarchy:
 
 Big thanks to everyone who has shipped merged pull requests across `@blixtrade`:
 
-[@luckey8031](https://github.com/luckey8031) · [@s1reyash](https://github.com/s1reyash) · [@ashenthefox](https://github.com/ashenthefox) · [@rayulumukku](https://github.com/rayulumukku) · [@Dani-Google](https://github.com/Dani-Google) · [@ktwu1997](https://github.com/ktwu1997) · [@vallevanessa](https://github.com/vallevanessa) · [@pranaykhodade1922-dot](https://github.com/pranaykhodade1922-dot) · [@PurabBehki](https://github.com/PurabBehki) · [@wilsonccccc](https://github.com/wilsonccccc) · [@medlabib](https://github.com/medlabib) · [@amshivang](https://github.com/amshivang) · [@Srinikeshj](https://github.com/Srinikeshj) · [@haseemajaz](https://github.com/haseemajaz) · [@Brilliancoder](https://github.com/Brilliancoder) · [@muhammaddani](https://github.com/muhammaddani) · [@harshacreate](https://github.com/harshacreate) · [@Prakash-codeMaker](https://github.com/Prakash-codeMaker) · [@techkayacodes](https://github.com/techkayacodes) · [@lawswit](https://github.com/lawswit) · [@supriya150207](https://github.com/supriya150207) · [@rushabh1328-max](https://github.com/rushabh1328-max) · [@Divyanshgupta2580](https://github.com/Divyanshgupta2580) · [@dharamdan01](https://github.com/dharamdan01) · [@rajvveer](https://github.com/rajvveer) · [@lucas-brito-dev8](https://github.com/lucas-brito-dev8) · [@ZweeTy23](https://github.com/ZweeTy23) · [@elmehdibajji45-lang](https://github.com/elmehdibajji45-lang) · [@amritansha4-ship](https://github.com/amritansha4-ship) · [@Sarfarosh-0](https://github.com/Sarfarosh-0) · [@viftode4](https://github.com/viftode4) · [@Vuap12](https://github.com/Vuap12) · [@Amritanshu355](https://github.com/Amritanshu355) · [@Beehtrix](https://github.com/Beehtrix) · [@lejeprince](https://github.com/lejeprince)
+<!-- CONTRIBUTORS_START -->
+[@Aaqibhafeezkhan](https://github.com/Aaqibhafeezkhan) · [@aaqilmohamedkt](https://github.com/aaqilmohamedkt) · [@amritansha4-ship](https://github.com/amritansha4-ship) · [@Amritanshu355](https://github.com/Amritanshu355) · [@amshivang](https://github.com/amshivang) · [@ashenthefox](https://github.com/ashenthefox) · [@Ayushsingh0002](https://github.com/Ayushsingh0002) · [@Beehtrix](https://github.com/Beehtrix) · [@bhardwajdevishika-sys](https://github.com/bhardwajdevishika-sys) · [@Brilliancoder](https://github.com/Brilliancoder) · [@CraftCamp1](https://github.com/CraftCamp1) · [@Dani-Google](https://github.com/Dani-Google) · [@dharamdan01](https://github.com/dharamdan01) · [@Divyanshgupta2580](https://github.com/Divyanshgupta2580) · [@elmehdibajji45-lang](https://github.com/elmehdibajji45-lang) · [@gravion-ux](https://github.com/gravion-ux) · [@harshacreate](https://github.com/harshacreate) · [@haseemajaz](https://github.com/haseemajaz) · [@jay23606](https://github.com/jay23606) · [@jeremyjpj0916](https://github.com/jeremyjpj0916) · [@jianguo1115](https://github.com/jianguo1115) · [@kasapdev](https://github.com/kasapdev) · [@ktwu1997](https://github.com/ktwu1997) · [@lawswit](https://github.com/lawswit) · [@lejeprince](https://github.com/lejeprince) · [@lucas-brito-dev8](https://github.com/lucas-brito-dev8) · [@luckey8031](https://github.com/luckey8031) · [@MarkCNathan](https://github.com/MarkCNathan) · [@medlabib](https://github.com/medlabib) · [@muhammaddani](https://github.com/muhammaddani) · [@Prakash-codeMaker](https://github.com/Prakash-codeMaker) · [@pranaykhodade1922-dot](https://github.com/pranaykhodade1922-dot) · [@PurabBehki](https://github.com/PurabBehki) · [@rajvveer](https://github.com/rajvveer) · [@rayulumukku](https://github.com/rayulumukku) · [@rushabh1328-max](https://github.com/rushabh1328-max) · [@s1reyash](https://github.com/s1reyash) · [@Sarfarosh-0](https://github.com/Sarfarosh-0) · [@Srinikeshj](https://github.com/Srinikeshj) · [@stefanraito](https://github.com/stefanraito) · [@supriya150207](https://github.com/supriya150207) · [@techkayacodes](https://github.com/techkayacodes) · [@vallevanessa](https://github.com/vallevanessa) · [@viftode4](https://github.com/viftode4) · [@Vuap12](https://github.com/Vuap12) · [@wilsonccccc](https://github.com/wilsonccccc) · [@ZweeTy23](https://github.com/ZweeTy23)
+<!-- CONTRIBUTORS_END -->
 
 Ship a merged PR on any repo here and get **credited in the release notes, listed above, and invited to join `@blixtrade` as a community org member** (so the Blix Trade badge shows on your GitHub profile).
 
